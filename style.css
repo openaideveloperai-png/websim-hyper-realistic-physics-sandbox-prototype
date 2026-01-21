@@ -1,0 +1,16 @@
+:root{
+  --bg:#0b0b0b;
+  --panel:rgba(18,18,18,0.7);
+  --accent:#e2a94a;
+  --muted:#9aa2a8;
+}
+html,body{height:100%;margin:0;background:linear-gradient(180deg,#050505,#0b0b0b);font-family:Inter,system-ui,Arial;}
+#viewport{display:block;width:100vw;height:100vh;touch-action:none}
+#hud{position:absolute;left:8px;top:8px;right:8px;pointer-events:none}
+#toolbar{pointer-events:auto;background:var(--panel);backdrop-filter:blur(6px);padding:8px;border-radius:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#toolbar button{background:#111;color:#fff;border:1px solid rgba(255,255,255,0.06);padding:8px 10px;border-radius:6px;cursor:pointer}
+#toolbar label{color:var(--muted);display:flex;gap:8px;align-items:center}
+#toolbar input[type=range]{width:160px}
+#info{pointer-events:auto;margin-top:8px;color:#cfd6da;font-size:13px}
+#selected-info{background:rgba(0,0,0,0.5);padding:8px;border-radius:6px}
+#log{margin-top:6px;max-height:22vh;overflow:auto;font-size:12px;color:#9aa2a8}
